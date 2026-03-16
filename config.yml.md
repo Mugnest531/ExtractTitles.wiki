@@ -21,12 +21,12 @@ menu:
   # Раз в сколько тиков обновлять открытое GUI-меню
   # 20 тиков = 1 секунда
   auto-refresh-ticks: 20
-## Пояснение
-_`purchase.currency-provider`_
-_Выбирает, через какую экономику будут покупки титулов._
-_`placeholders.none-word`_
-_Слово для placeholder-вывода, когда титул не активен._
-_`validation.expiry-check-interval-seconds`_
-_Частота проверки истечения временных титулов._
-_`menu.auto-refresh-ticks`_
-_Частота обновления меню, чтобы таймеры не “висели”._
+Пояснение
+purchase.currency-provider
+Выбирает, через какую экономику будут покупки титулов.
+placeholders.none-word
+Слово для placeholder-вывода, когда титул не активен.
+validation.expiry-check-interval-seconds
+Частота проверки истечения временных титулов.
+menu.auto-refresh-ticks
+Частота обновления меню, чтобы таймеры не “висели”.
