@@ -1,9 +1,46 @@
 `tities.yml` — основной файл с титулами.
 
-## Значения display-name, raw, visible
-- `display-name` — главное красивое имя титула (в меню и сообщениях плагина).
-- `raw` — второе имя титула для отображения в меню/чате внутри логики плагина (когда нужен отдельный стиль подписи).
-- `visible` — формат отображения через placeholder-вывод (TAB, Scoreboard, Nametag, Hologram и т.д.).
+## Значения параметров `titles.yml`
+
+- `titles` — корневой раздел, где хранятся все титулы.
+- `<id титула>` (например `warrior`, `alchemist`) — внутренний ID титула для команд и placeholder-проверок.
+- `display-name` — главное красивое имя титула (используется в меню и сообщениях плагина).
+- `raw` — второе имя титула для внутреннего отображения в меню/чате внутри логики плагина (когда нужен отдельный стиль подписи).
+- `visible` — формат отображения титула через placeholder-вывод (TAB, Scoreboard, Nametag, Hologram и т.д.).
+- `description` — описание титула в карточке меню.
+- `icon` — базовая иконка титула (Material), если состояние не переопределено в `menu-icons`.
+- `menu-icons` — блок иконок титула по состояниям в меню.
+- `menu-icons.not-owned` — иконка, когда титул не куплен.
+- `menu-icons.not-owned.material` — материал предмета для состояния “не куплен”.
+- `menu-icons.not-owned.glow` — включить/выключить перелив для состояния “не куплен”.
+- `menu-icons.owned-inactive` — иконка, когда титул куплен, но не активирован.
+- `menu-icons.owned-inactive.material` — материал предмета для состояния “куплен, но не активен”.
+- `menu-icons.owned-inactive.glow` — перелив для состояния “куплен, но не активен”.
+- `menu-icons.owned-active` — иконка, когда титул куплен и активен.
+- `menu-icons.owned-active.material` — материал предмета для состояния “активен”.
+- `menu-icons.owned-active.glow` — перелив для состояния “активен”.
+- `enabled` — включен ли титул в системе (`true/false`).
+- `purchase-options` — блок вариантов покупки титула.
+- `purchase-options.permanent` — настройки покупки навсегда.
+- `purchase-options.permanent.enabled` — доступна ли постоянная покупка (`true/false`).
+- `purchase-options.permanent.cost` — цена покупки навсегда.
+- `purchase-options.temporary` — варианты временной покупки (ключ = длительность, значение = цена).
+- `purchase-options.temporary.<duration>` — конкретная длительность (`1h`, `7d`, `30d` и т.д.) с ценой.
+- `effects` — список эффектов, которые применяются, пока титул активен.
+- `effects[].type` — тип эффекта (`max_health`, `potion`, `permission`, `command`, `mining_3x3` или `template`).
+- `effects[].amount` — значение для эффекта `max_health`.
+- `effects[].effect` — тип зелья для эффекта `potion`.
+- `effects[].amplifier` — уровень эффекта зелья (0 = I, 1 = II, 2 = III).
+- `effects[].ambient` — атмосферный режим эффекта зелья (`true/false`).
+- `effects[].particles` — показывать частицы эффекта (`true/false`).
+- `effects[].icon` — показывать иконку эффекта (`true/false`).
+- `effects[].nodes` — список permission-нод для эффекта `permission`.
+- `effects[].on-activate` — команды при активации титула для эффекта `command`.
+- `effects[].on-deactivate` — команды при деактивации титула для эффекта `command`.
+- `effects[].tools` — разрешенные инструменты для эффекта `mining_3x3`.
+- `effects[].worlds` — разрешенные миры для эффекта `mining_3x3`.
+- `effects[].disabled-blocks` — блоки, которые нельзя ломать эффектом `mining_3x3`.
+- `effects[].template` — подключение шаблона эффекта из `effects.yml`.
 
 ## Пример полного файла
 ```yml
