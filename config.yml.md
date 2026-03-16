@@ -20,7 +20,7 @@ validation:
 menu:
   # Раз в сколько тиков обновлять открытое GUI-меню
   # 20 тиков = 1 секунда
-  auto-refresh-ticks: 20
+  auto-refresh-ticks: 20```
 Пояснение
 purchase.currency-provider
 Выбирает, через какую экономику будут покупки титулов.
