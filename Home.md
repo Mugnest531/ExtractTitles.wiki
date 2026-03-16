@@ -1,25 +1,14 @@
-# ExtractTitles — подробная вики
+# ExtractTitles
 
-ExtractTitles — плагин титулов для Paper 1.21.x, где всё настраивается через YAML:
-- покупка титулов (Vault / PlayerPoints)
-- временные и постоянные титулы
-- GUI меню `/titles`
-- PlaceholderAPI
-- эффекты титулов
-- SQLite / MySQL
+ExtractTitles — плагин титулов для Paper 1.21.x с GUI-меню, покупкой через Vault/PlayerPoints, временными и постоянными титулами, PlaceholderAPI и системой эффектов.
 
-## Быстрый порядок настройки
-1. Настрой `config.yml` (валюта, общие параметры)
-2. Настрой `storage.yml` (SQLite или MySQL)
-3. Настрой `messages.yml` (тексты, формат времени)
-4. Настрой `menus.yml` (вид меню)
-5. Настрой `titles.yml` (сами титулы)
-6. Опционально настрой `effects.yml` (шаблоны эффектов)
-7. Выполни `/extracttitles reload`
+## Что можно сделать
+- Создать титулы в `titles.yml`
+- Настроить внешний вид меню в `menus.yml`
+- Настроить все сообщения в `messages.yml`
+- Выбрать SQLite или MySQL в `storage.yml`
+- Использовать титулы в TAB, scoreboard, chat через PlaceholderAPI
 
-## Полезные ссылки
-- Формат даты Java (`expire-time-format`) — [Нажми! Официальный DateTimeFormatter](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/format/DateTimeFormatter.html)
-- MiniMessage формат — [Нажми! Официальная документация Paper](https://docs.papermc.io/adventure/minimessage/format)
-- Материалы предметов — [Нажми! Официальный Material](https://jd.papermc.io/paper/1.21.1/org/bukkit/Material.html)
-- Эффекты зелья — [Нажми! Официальный PotionEffectType](https://jd.papermc.io/paper/1.21.11/org/bukkit/potion/PotionEffectType.html)
-- PlaceholderAPI wiki — [Нажми! Официальная вики PlaceholderAPI](https://wiki.placeholderapi.com/)
+## Важное
+- Все YAML-файлы редактируй в **UTF-8 без BOM**
+- После изменения конфигов: `/extracttitles reload` (или рестарт)
