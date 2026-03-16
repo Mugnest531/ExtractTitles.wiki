@@ -22,12 +22,12 @@ menu:
   # 20 тиков = 1 секунда
   auto-refresh-ticks: 20
 ```
-Пояснение
-purchase.currency-provider
-Выбирает, через какую экономику будут покупки титулов.
-placeholders.none-word
-Слово для placeholder-вывода, когда титул не активен.
-validation.expiry-check-interval-seconds
-Частота проверки истечения временных титулов.
-menu.auto-refresh-ticks
-Частота обновления меню, чтобы таймеры не “висели”.
+## Пояснение
+* `purchase.currency-provider`
+  Выбирает, через какую экономику будут покупки титулов.
+* `placeholders.none-word`
+  Слово для placeholder-вывода, когда титул не активен.
+* `validation.expiry-check-interval-seconds`
+  Частота проверки истечения временных титулов.
+* `menu.auto-refresh-ticks`
+  Частота обновления меню, чтобы таймеры не “висели”.
