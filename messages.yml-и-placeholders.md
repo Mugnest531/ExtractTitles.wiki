@@ -75,13 +75,13 @@ messages:
 - `{active}` — активный титул
 
 ## PlaceholderAPI
-- `%extracttitles_active_title%`
-- `%extracttitles_active_title_name%`
-- `%extracttitles_active_title_raw%`
-- `%extracttitles_owned_count%`
-- `%extracttitles_total_count%`
-- `%extracttitles_active_title_or_none%`
-- `%extracttitles_active_title_or_blank%`
-- `%extracttitles_has_title_<id>%`
-- `%extracttitles_title_expiry_<id>%`
-- `%extracttitles_title_remaining_<id>%`
+- `%extracttitles_active_title%` — выводит текущий активный титул игрока (формат титула для отображения).
+- `%extracttitles_active_title_name%` — выводит `display-name` активного титула.
+- `%extracttitles_active_title_raw%` — выводит `raw` активного титула.
+- `%extracttitles_owned_count%` — сколько титулов у игрока уже куплено/выдано.
+- `%extracttitles_total_count%` — сколько титулов всего доступно в плагине.
+- `%extracttitles_active_title_or_none%` — активный титул, а если его нет — текст из `none-word` (например `нет`).
+- `%extracttitles_active_title_or_blank%` — активный титул, а если его нет — пустая строка.
+- `%extracttitles_has_title_<id>%` — есть ли у игрока конкретный титул (`true` / `false`), например `%extracttitles_has_title_warrior%`.
+- `%extracttitles_title_expiry_<id>%` — дата окончания конкретного титула у игрока (для временного), для постоянного обычно навсегда/неограничено.
+- `%extracttitles_title_remaining_<id>%` — сколько времени осталось у конкретного титула (например `6д. 4ч. 12мин.`), для постоянного — `навсегда`/`неограничено`.
