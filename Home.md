@@ -1,5 +1,3 @@
-# ExtractTitles
-
 ExtractTitles — плагин титулов для Paper 1.21.x с GUI, покупкой через Vault/PlayerPoints, временными и постоянными титулами, PlaceholderAPI и системой эффектов.
 
 ## Что можно настроить
