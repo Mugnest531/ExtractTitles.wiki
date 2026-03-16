@@ -106,5 +106,7 @@ purchase-options:
     14d: 650
 ```
 
+80, 200, 650 — цена титула
+
 ## Материалы предметов
 - [Нажми! Material (официально)](https://jd.papermc.io/paper/1.21.1/org/bukkit/Material.html)
