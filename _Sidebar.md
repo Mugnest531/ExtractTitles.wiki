@@ -1,21 +1,12 @@
 ## ExtractTitles Wiki
 
 - [Главная](Home)
-- [Установка](Установка)
-- [Быстрый старт](Быстрый-старт)
-- [config.yml](config.yml)
-- [storage.yml](storage.yml)
-- [messages.yml](messages.yml)
-- [menus.yml](menus.yml)
-- [titles.yml](titles.yml)
-- [effects.yml](effects.yml)
-- [PlaceholderAPI](PlaceholderAPI)
-- [Примеры](Примеры)
-- [FAQ](FAQ)
-
----
-
-### Полезные ссылки
-- [Material (Paper API)](https://jd.papermc.io/paper/1.21.1/org/bukkit/Material.html)
-- [PotionEffectType (Paper API)](https://jd.papermc.io/paper/1.21.11/org/bukkit/potion/PotionEffectType.html)
-- [MiniMessage Format](https://docs.papermc.io/adventure/minimessage/format)
+- [Установка-и-быстрый-старт](Установка-и-быстрый-старт)
+- [Настройка-config.yml](Настройка-config.yml)
+- [Настройка-storage.yml](Настройка-storage.yml)
+- [Настройка-messages.yml](Настройка-messages.yml)
+- [Настройка-menus.yml](Настройка-menus.yml)
+- [Настройка-titles.yml](Настройка-titles.yml)
+- [Настройка-effects.yml](Настройка-effects.yml)
+- [PlaceholderAPI-и-переменные](PlaceholderAPI-и-переменные)
+- [RGB-MiniMessage-и-цвета](RGB-MiniMessage-и-цвета)
