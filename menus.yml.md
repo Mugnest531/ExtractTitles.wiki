@@ -69,17 +69,17 @@ menu:
 ```
 
 ## Переменные menus.yml
-- `{balance}`
-- `{owned_total}`
-- `{active}`
-- `{active_expiry}`
-- `{name}`
-- `{title_id}`
-- `{description}`
-- `{cost}`
-- `{purchase_options}`
-- `{owned_expiry}`
-- `{line}`
+- `{balance}` — баланс игрока (из выбранной экономики: Vault/PlayerPoints).
+- `{owned_total}` — количество купленных титулов игрока в формате `куплено/всего` (пример: `2/5`).
+- `{active}` — активный титул игрока (или текст отсутствия, если титул не выбран).
+- `{active_expiry}` — срок активного титула (`навсегда` или оставшееся время).
+- `{name}` — имя текущего титула для карточки (обычно `display-name`).
+- `{title_id}` — внутренний ID титула (например `warrior`, `miner`).
+- `{description}` — описание титула из `titles.yml`.
+- `{cost}` — цена покупки текущего титула.
+- `{purchase_options}` — варианты покупки (например `навсегда`, `30d`, `7d` и т.д.).
+- `{owned_expiry}`— срок владения этим титулом у игрока (`навсегда` или остаток времени).
+- `{line}` — разделитель из `menu.cards.separator` (декоративная линия для лора).
 
 ## Материалы
 - [Нажми! Material (Paper)](https://jd.papermc.io/paper/1.21.1/org/bukkit/Material.html)
