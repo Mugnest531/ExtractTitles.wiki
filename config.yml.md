@@ -1,4 +1,3 @@
-# config.yml
 
 `config.yml` задает общие правила работы плагина.
 
@@ -22,12 +21,13 @@ menu:
   # 20 тиков = 1 секунда
   auto-refresh-ticks: 20
 ```
+
 ## Пояснение
-* `purchase.currency-provider` —
+- `purchase.currency-provider`  
   Выбирает, через какую экономику будут покупки титулов.
-* `placeholders.none-word` —
+- `placeholders.none-word`  
   Слово для placeholder-вывода, когда титул не активен.
-* `validation.expiry-check-interval-seconds` —
+- `validation.expiry-check-interval-seconds`  
   Частота проверки истечения временных титулов.
-* `menu.auto-refresh-ticks` —
+- `menu.auto-refresh-ticks`  
   Частота обновления меню, чтобы таймеры не “висели”.
