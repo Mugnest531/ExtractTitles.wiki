@@ -64,7 +64,7 @@ Examples:
 - yyyy-MM-dd HH:mm:ss -> 2026-03-16 23:25:41
 
 Official:
-- Click! DateTimeFormatter (Oracle)
+- [Click! Date format DateTimeFormatter (Oracle)](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/time/format/DateTimeFormatter.html)
 
 ## Variables in messages.yml
 - {title} — title name
