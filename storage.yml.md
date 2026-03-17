@@ -1,27 +1,26 @@
-`storage.yml` определяет, где хранить данные игроков и титулов.
+`storage.yml` defines where player/title data is stored.
 
-## Пример полного файла (с SQLite и MySQL настройками)
+## Full file example (SQLite + MySQL)
 ```yml
 storage:
-  # active type: sqlite | mysql
-  type: sqlite
+  # active type: SQLITE | MYSQL
+  type: SQLITE
 
-sqlite:
-  file: "extracttitles.db"
+  sqlite:
+    file: "extracttitles.db"
 
-mysql:
-  host: "127.0.0.1"
-  port: 3306
-  database: "extracttitles"
-  username: "root"
-  password: "123456"
-  ssl: false
+  mysql:
+    host: "127.0.0.1"
+    port: 3306
+    database: "extracttitles"
+    username: "root"
+    password: "123456"
 ```
 
-## Как работает
-- Если `storage.type: sqlite`, используется локальный файл `sqlite.file`.
-- Если `storage.type: mysql`, используются параметры из блока `mysql`.
+## How it works
+- If `storage.type: SQLITE`, plugin uses local SQLite file.
+- If `storage.type: MYSQL`, plugin uses MySQL connection settings.
 
-## Рекомендация
-- Для обычного сервера проще и быстрее стартовать с SQLite.
-- Для крупных проектов и нескольких серверов используй MySQL.
+## Recommendation
+- Use SQLite for simple/single-server setups.
+- Use MySQL for larger or multi-server setups.
