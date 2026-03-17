@@ -18,8 +18,8 @@ ExtractTitles is a titles plugin for Paper 1.21.x with GUI, purchases via Vault/
 7. Run /extracttitles reload
 
 ## Official links
-- Click! Date format DateTimeFormatter (Oracle)
-- Click! MiniMessage format (Paper)
-- Click! Material (Paper API)
-- Click! PotionEffectType (Paper API)
-- Click! PlaceholderAPI Wiki
+- [Click! Date format DateTimeFormatter (Oracle)](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/time/format/DateTimeFormatter.html)
+- [Click! MiniMessage format (Paper)](https://docs.papermc.io/adventure/minimessage/format)
+- [Click! Material (Paper API)](https://jd.papermc.io/paper/1.21.1/org/bukkit/Material.html)
+- [Click! PotionEffectType (Paper API)](https://jd.papermc.io/paper/1.21.1/org/bukkit/potion/PotionEffectType.html)
+- [Click! PlaceholderAPI Wiki](https://wiki.placeholderapi.com/)
