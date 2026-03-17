@@ -1,26 +1,27 @@
-`storage.yml` defines where player/title data is stored.
+storage.yml defines where player and title data is stored.
 
-## Full file example (SQLite + MySQL)
-```yml
+## Full file example (with SQLite and MySQL settings)
+yml
 storage:
-  # active type: SQLITE | MYSQL
-  type: SQLITE
+  # active type: sqlite | mysql
+  type: sqlite
 
-  sqlite:
-    file: "extracttitles.db"
+sqlite:
+  file: "extracttitles.db"
 
-  mysql:
-    host: "127.0.0.1"
-    port: 3306
-    database: "extracttitles"
-    username: "root"
-    password: "123456"
-```
+mysql:
+  host: "127.0.0.1"
+  port: 3306
+  database: "extracttitles"
+  username: "root"
+  password: "123456"
+  ssl: false
+
 
 ## How it works
-- If `storage.type: SQLITE`, plugin uses local SQLite file.
-- If `storage.type: MYSQL`, plugin uses MySQL connection settings.
+- If storage.type: sqlite, the local sqlite.file is used.
+- If storage.type: mysql, parameters from the mysql block are used.
 
 ## Recommendation
-- Use SQLite for simple/single-server setups.
-- Use MySQL for larger or multi-server setups.
+- For a regular server, it is easier and faster to start with SQLite.
+- For large projects and multiple servers, use MySQL.
