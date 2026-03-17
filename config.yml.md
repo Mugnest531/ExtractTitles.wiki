@@ -1,7 +1,7 @@
 config.yml defines the general plugin behavior.
 
 ## Full file example
-yml
+```yml
 purchase:
   # Global currency for title purchases
   # Possible values: PLAYERPOINTS or VAULT
@@ -19,7 +19,7 @@ menu:
   # How often (in ticks) to refresh open GUI menu
   # 20 ticks = 1 second
   auto-refresh-ticks: 20
-
+```
 
 ## Explanation
 - purchase.currency-provider  
