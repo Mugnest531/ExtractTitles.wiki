@@ -1,7 +1,7 @@
 messages.yml contains all plugin text: replies to players, errors, help, date format.
 
 ## Full file example
-yml
+```yml
 messages:
   no-permission: "<#ff6b6b>You do not have permission.</#ff6b6b>"
   only-player: "<#ff6b6b>This command can only be used by a player.</#ff6b6b>"
@@ -55,7 +55,7 @@ messages:
     - "<#8be9fd>/extracttitles granttemp <player> <id> <1d></#8be9fd>"
     - "<#8be9fd>/extracttitles clearactive <player></#8be9fd>"
     - "<#8be9fd>/extracttitles debug [player]</#8be9fd>"
-
+```
 
 ## What is expire-time-format
 expire-time-format defines date format for {expire_at}.  
