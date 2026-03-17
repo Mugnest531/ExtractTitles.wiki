@@ -1,7 +1,7 @@
 storage.yml defines where player and title data is stored.
 
 ## Full file example (with SQLite and MySQL settings)
-yml
+```yml
 storage:
   # active type: sqlite | mysql
   type: sqlite
@@ -16,7 +16,7 @@ mysql:
   username: "root"
   password: "123456"
   ssl: false
-
+```
 
 ## How it works
 - If storage.type: sqlite, the local sqlite.file is used.
