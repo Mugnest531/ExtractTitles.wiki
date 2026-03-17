@@ -1,4 +1,4 @@
-The plugin uses MiniMessage for text styling, gradients, and RGB colors.
+Plugin uses MiniMessage for text formatting, colors, and gradients.
 
 ## HEX color example
 ```txt
@@ -17,10 +17,10 @@ The plugin uses MiniMessage for text styling, gradients, and RGB colors.
 <underlined>Underlined</underlined>
 ```
 
-## Official docs
+## Official documentation
 - [Click! MiniMessage format (official)](https://docs.papermc.io/adventure/minimessage/format)
 - [Click! MiniMessage overview (official)](https://docs.papermc.io/adventure/minimessage/)
 
-## RGB/HEX pickers
+## RGB/HEX color pickers
 - [Click! Coolors](https://coolors.co/)
 - [Click! HTML Color Codes](https://htmlcolorcodes.com/)
