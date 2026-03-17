@@ -1,33 +1,32 @@
+`config.yml` controls global plugin behavior.
 
-`config.yml` задает общие правила работы плагина.
-
-## Пример полного файла
+## Full file example
 ```yml
 purchase:
-  # Глобальная валюта для покупки титулов
-  # Возможные значения: PLAYERPOINTS или VAULT
+  # Global currency provider for title purchases
+  # Allowed values: PLAYERPOINTS or VAULT
   currency-provider: PLAYERPOINTS
 
 placeholders:
-  # Что показывать, когда активного титула нет
-  none-word: "нет"
+  # Text shown when player has no active title
+  none-word: "none"
 
 validation:
-  # Раз в сколько секунд проверять истёкшие временные титулы
+  # How often (seconds) to check expired temporary titles
   expiry-check-interval-seconds: 30
 
 menu:
-  # Раз в сколько тиков обновлять открытое GUI-меню
-  # 20 тиков = 1 секунда
+  # How often (ticks) to refresh open GUI menu
+  # 20 ticks = 1 second
   auto-refresh-ticks: 20
 ```
 
-## Пояснение
+## Explanation
 - `purchase.currency-provider`  
-  Выбирает, через какую экономику будут покупки титулов.
+  Selects economy provider for title purchases.
 - `placeholders.none-word`  
-  Слово для placeholder-вывода, когда титул не активен.
+  Placeholder fallback text when no title is active.
 - `validation.expiry-check-interval-seconds`  
-  Частота проверки истечения временных титулов.
+  Expiration validation frequency.
 - `menu.auto-refresh-ticks`  
-  Частота обновления меню, чтобы таймеры не “висели”.
+  GUI refresh frequency for real-time timer updates.
