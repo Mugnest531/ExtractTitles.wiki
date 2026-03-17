@@ -2,7 +2,7 @@ tities.yml is the main file where all titles are created and configured.
 
 ## Full structure of one title
 
-yml
+```yml
 titles:
   <title_id>:
     display-name: "<...>"
@@ -33,7 +33,7 @@ titles:
 
     effects:
       - type: ...
-
+```
 
 ---
 
@@ -120,12 +120,12 @@ Format:
 - right side: price for that duration
 
 Example:
-yml
+```yml
 temporary:
   6h: 80
   3d: 200
   14d: 650
-
+```
 
 Supported duration units:
 - h — hours
@@ -147,16 +147,16 @@ List of effects that work while title is active.
 You can specify:
 - built-in effects (type: max_health, potion, permission, command, mining_3x3)
 - or a template from effects.yml:
-yml
+```yml
 effects:
   - template: speed_boost
-
+```
 
 ---
 
 ## Full clear example (2 titles)
 
-yml
+```yml
 titles:
   warrior:
     display-name: "<gradient:#ff9f43:#ee5253><bold>Warrior</bold></gradient>"
@@ -222,7 +222,7 @@ titles:
         ambient: false
         particles: true
         icon: true
-
+```
 
 ---
 
@@ -239,7 +239,7 @@ titles:
 7. Run /extracttitles reload.
 
 Minimal custom title example:
-yml
+```yml
 titles:
   fisher:
     display-name: "<gradient:#4facfe:#00f2fe><bold>Fisher</bold></gradient>"
@@ -270,7 +270,7 @@ titles:
         ambient: false
         particles: true
         icon: true
-
+```
 
 ---
 
@@ -278,4 +278,4 @@ titles:
 
 - [Click! Material (Paper)](https://jd.papermc.io/paper/1.21.1/org/bukkit/Material.html)
 - [Click! PotionEffectType (Paper)](https://jd.papermc.io/paper/1.21.1/org/bukkit/potion/PotionEffectType.html)
-- Click! MiniMessage format (official)
+- [Click! MiniMessage format (official)](https://docs.papermc.io/adventure/minimessage/format)
