@@ -82,4 +82,4 @@ menu:
 - {line} — separator from menu.cards.separator (decorative lore line).
 
 ## Materials
-- Click! Material (Paper)
+- [Click! Material (Paper)](https://jd.papermc.io/paper/1.21.1/org/bukkit/Material.html)
